@@ -2,7 +2,7 @@
 ## Tools 
 - Python 
 - Pandas
-- VS code
+- VS Code
 ## Dataset
 - Netflix Movies and TV shows
 ## Source
